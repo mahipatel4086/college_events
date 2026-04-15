@@ -50,7 +50,7 @@ CREATE TABLE payments (
 
 -- Default admin account (password: admin123)
 INSERT INTO admins (username, password) VALUES
-('admin', '$2y$10$8KzQNHgz0wJGqFpVbOIeve1O8RIhGRQjk7F3lXFnYK/0RaEES.WI2');
+('admin', '$2y$10$l9s9UcIqDnWFM.JD94cmmOMIwMneKAk7CkeeN05dRaQDaSSwG12TK');
 
 -- Sample events
 INSERT INTO events (title, description, event_date, event_time, location, max_seats, fee) VALUES
