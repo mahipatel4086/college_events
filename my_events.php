@@ -57,9 +57,9 @@ $registrations = $stmt->fetchAll();
                             </td>
                             <td>
                                 <?php if ($reg['transaction_id']): ?>
-                                    <span class="badge badge-free">Paid</span>
+                                    <span class="badge badge-success">Paid</span>
                                 <?php else: ?>
-                                    <span class="badge badge-paid">Pending</span>
+                                    <span class="badge badge-warning">Pending</span>
                                 <?php endif; ?>
                             </td>
                             <td>

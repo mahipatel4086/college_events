@@ -79,9 +79,9 @@ $registrations = $stmt->fetchAll();
                         <td><?= $reg['fee'] > 0 ? '$' . number_format($reg['fee'], 2) : 'Free' ?></td>
                         <td>
                             <?php if ($reg['transaction_id']): ?>
-                                <span class="badge badge-free">Paid</span>
+                                <span class="badge badge-success">Paid</span>
                             <?php else: ?>
-                                <span class="badge badge-paid">Pending</span>
+                                <span class="badge badge-warning">Pending</span>
                             <?php endif; ?>
                         </td>
                         <td><?= htmlspecialchars($reg['transaction_id'] ?? 'N/A') ?></td>
